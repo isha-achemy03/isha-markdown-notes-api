@@ -1,0 +1,15 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="isha-markdown-notes-api"
+version="0.1.0"
+description="Stdlib HTTP CRUD notes API with markdown rendering"
+readme="README.md"
+requires-python=">=3.10"
+license={text="MIT"}
+authors=[{name="Sirisha Pinisetti"}]
+
+[tool.setuptools.packages.find]
+include=["isha_markdown_notes_api*"]
